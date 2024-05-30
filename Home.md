@@ -10,8 +10,7 @@ Welcome to the mlu-ops wiki!
 * [Cambricon CNDrv Developer Guide](https://www.cambricon.com/docs/sdk_1.15.0/cntoolkit_3.7.2/cndrv_2.7.1/index.html)
 * [Cambricon CNDDB User Guide](https://www.cambricon.com/docs/sdk_1.15.0/cntoolkit_3.7.2/cngdb_3.7.2/index.html)
 
-
-# MLU-OPS-Operator-Development Docs
+# MLU-OPS Operator Development Docs
 * [MLU-OPS-Operator-Development-Process](https://github.com/Cambricon/mlu-ops/blob/master/docs/MLU-OPS-Operator-Development-Process.md)
 * [MLU-OPS-Operator-Design-Doc-Template](https://github.com/Cambricon/mlu-ops/blob/master/docs/MLU-OPS-Operator-Design-Doc-Template.md)
 * [MLU-OPS-Compile-Develop-And-Test](https://github.com/Cambricon/mlu-ops/blob/master/docs/MLU-OPS-Compile-Develop-And-Test.md)
