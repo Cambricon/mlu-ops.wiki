@@ -1,4 +1,5 @@
 Welcome to the mlu-ops wiki!
+![](https://github.com/Cambricon/mlu-ops/blob/master/docs/MLU-OPS-LOGO.png)
 # Website
 * [Official Website](https://developer.cambricon.com/)
 # Cambricon Operator Development Docs
