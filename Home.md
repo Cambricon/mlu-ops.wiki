@@ -20,4 +20,4 @@ Welcome to the mlu-ops wiki!
 * [Gencase-User-Guide](https://github.com/Cambricon/mlu-ops/blob/master/docs/Gencase-User-Guide-zh.md)
 * [MLU-OPS-Foolproof-Guide-zh](https://github.com/Cambricon/mlu-ops/blob/master/docs/MLU-OPS-Foolproof-Guide-zh.md)
 * [MLU-OPS-Test-Report-Template](https://github.com/Cambricon/mlu-ops/blob/master/docs/MLU-OPS-Test-Report-Template.md)
-* [Pull-Request](https://github.com/Cambricon/mlu-ops/blob/master/docs/Pull-Request.md)
+* [MLU-OPS-Pull-Request](https://github.com/Cambricon/mlu-ops/blob/master/docs/Pull-Request.md)
